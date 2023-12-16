@@ -1,6 +1,6 @@
 # ToDo List
 
-- 2023.12.16 GPG key + sign for my commits = `Verified`.
+- 2023.12.16 GPG key + sign for my commits = `Verified`. https://docs.github.com/en/authentication/managing-commit-signature-verification
 
 - 2023.12.09 Relaxed requirements for 'libc6'  for installation on Debian 9 (Stretch) / Ubuntu 16.04 LTS (Xenial Xerus).
 
